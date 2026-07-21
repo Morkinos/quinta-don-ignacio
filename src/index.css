@@ -1,1 +1,16 @@
 @import "tailwindcss";
+
+@theme {
+  --color-olive-50:  #f4f5ed;
+  --color-olive-100: #e5e8d4;
+  --color-olive-300: #b9c188;
+  --color-olive-500: #7d8a4a;
+  --color-olive-700: #5a643a;
+  --color-olive-900: #3a4028;
+
+  --color-softblue-50:  #eef4f8;
+  --color-softblue-100: #d9e6ef;
+  --color-softblue-300: #a3c3d9;
+  --color-softblue-500: #6a97b8;
+  --color-softblue-700: #4a7391;
+}
