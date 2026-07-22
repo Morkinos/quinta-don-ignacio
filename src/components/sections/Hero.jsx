@@ -20,10 +20,10 @@ function Hero() {
             {/* Contenido */}
             <div className="relative z-10 text-center px-4 max-w-3xl">
                 <h1 className="text-4xl md:text-6xl font-bold text-white mb-4">
-                    Tu refugio de tranquilidad
+                    Quinta Don Ignacio
                 </h1>
                 <p className="text-lg md:text-xl text-white/90 mb-8">
-                    Una casa pensada para desconectar, rodeada de naturaleza y confort.
+                    Tu refugio de tranquilidad, rodeado de naturaleza.
                 </p>
                 <a
                 href="#contact"
