@@ -3,6 +3,8 @@ import Hero from './components/sections/Hero'
 import About from './components/sections/About'
 import Gallery from './components/sections/Gallery'
 import Spaces from './components/sections/Spaces'
+import Nearby from './components/sections/Nearby'
+
 
 function App() {
   return (
@@ -12,6 +14,7 @@ function App() {
       <About />
       <Gallery />
       <Spaces />
+      <Nearby />
     </div>
   )
 }
