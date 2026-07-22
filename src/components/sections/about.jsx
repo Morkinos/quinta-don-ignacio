@@ -1,5 +1,5 @@
-import aboutImg from '../../assets/about.jpg'
-import SectionTitle from '../common/SectionTitle'
+import aboutImg from '../../assets/images/about.jpg'
+import SectionTitle from '../ui/SectionTitle'
 
 function About() {
     return (

@@ -5,7 +5,7 @@ function Navbar() {
 
     const navLinks = [
         { label: 'Inicio', href: '#hero' },
-        { label: 'La Propiedad', href: '#abaout' },
+        { label: 'La Propiedad', href: '#about' },
         { label: 'Habitaciones', href: '#rooms' },
         { label: 'Galería', href: '#gallery' },
         { label: 'Contacto', href: '#contact' },
