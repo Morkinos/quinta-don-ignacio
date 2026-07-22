@@ -1,7 +1,11 @@
+import Navbar from './components/layout/Navbar'
+import Hero from './components/sections/Hero'
+
 function App() {
   return (
     <div className="min-h-screen bg-olive-50 flex items-center justify-center">
-      <h1 className="text-olive-900 text-4xl font-bold">Casa Vacacional</h1>
+      <Navbar />
+      <Hero />
     </div>
   )
 }
