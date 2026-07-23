@@ -4,7 +4,9 @@ import About from './components/sections/About'
 import Gallery from './components/sections/Gallery'
 import Spaces from './components/sections/Spaces'
 import Nearby from './components/sections/Nearby'
-
+import Location from './components/sections/LocationMap'
+import Testimonials from './components/sections/Testimonials'
+import Faq from './components/sections/Faq'
 
 function App() {
   return (
@@ -15,6 +17,9 @@ function App() {
       <Gallery />
       <Spaces />
       <Nearby />
+      <Location />
+      <Testimonials />
+      <Faq />
     </div>
   )
 }

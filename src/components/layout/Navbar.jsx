@@ -9,6 +9,8 @@ function Navbar() {
         { label: 'La Casa', href: '#spaces' },
         { label: 'Galería', href: '#gallery' },
         { label: 'Contacto', href: '#contact' },
+        { label: 'Testimonios', href: '#testimonials' },
+        { label: 'Actividades Cercanas', href: '#nearby' }
     ]
     return (
         <header className="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-sm shadow-sm z-50">
