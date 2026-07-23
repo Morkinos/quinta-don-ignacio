@@ -7,6 +7,7 @@ import Nearby from './components/sections/Nearby'
 import Location from './components/sections/LocationMap'
 import Testimonials from './components/sections/Testimonials'
 import Faq from './components/sections/Faq'
+import Contact from './components/sections/Contact'
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
       <Location />
       <Testimonials />
       <Faq />
+      <Contact />
     </div>
   )
 }

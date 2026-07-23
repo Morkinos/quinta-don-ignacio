@@ -2,6 +2,8 @@ import { spaces } from '../../data/spaces'
 import SectionTitle from '../ui/SectionTitle'
 import SpaceCard from '../ui/SpaceCard'
 
+
+
 function Spaces() {
   return (
     <section id="spaces" className="scroll-mt-20 py-20 px-4 md:px-8">
