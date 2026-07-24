@@ -1,4 +1,5 @@
-import { FaWhatsapp, FaEnvelope, FaInstagram } from 'react-icons/fa'
+import { FaWhatsapp, FaEnvelope , FaInstagram } from 'react-icons/fa'
+
 
 const quickLinks = [
     { label: 'Inicio', href: '#hero' },
@@ -26,10 +27,10 @@ function Footer() {
           <ul className="space-y-2">
             {quickLinks.map((link) => (
               <li key={link.href}>
-                <a>
+                <a
                   href={link.href}
-                  className="text-olive-100 hover:text-white text-sm transition-colors"
-                <a/>
+                  className="text-olive-100 hover:text-white text-sm transition-colors">
+                
                   {link.label}
                 </a>
               </li>
