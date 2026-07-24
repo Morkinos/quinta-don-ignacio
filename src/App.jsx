@@ -8,6 +8,7 @@ import Location from './components/sections/LocationMap'
 import Testimonials from './components/sections/Testimonials'
 import Faq from './components/sections/Faq'
 import Contact from './components/sections/Contact'
+import Footer from './components/layout/Footer'
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <Testimonials />
       <Faq />
       <Contact />
+      <Footer />
     </div>
   )
 }
